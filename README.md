@@ -1,14 +1,12 @@
 # Rössler Attractor Analysis
 
-> **Status:** only this README is online for now. The source code, results and figures described below have not been uploaded yet.
-
 Numerical study of the chaotic **Rössler system** in Python: integration, Poincaré section,
 first-return map, detection of periodic orbits and sensitivity to initial conditions.
 
 Master 1 CHPS (High-Performance Computing and Simulation), Université de Perpignan Via Domitia,
 semester 1 (2025–2026). Supervised by Martin Rosalie.
 
-<!-- ![Overview of the attractor, its Poincaré section and its first-return map](figures/rossler_overview_alpha_0.86.png) -->
+![Overview of the attractor, its Poincaré section and its first-return map](figures/rossler_overview_alpha_0.86.png)
 
 ## The system
 
@@ -52,17 +50,13 @@ Options:
 
 ## More figures
 
-<!--
 | First-return map | Periodic orbits |
 |---|---|
 | ![First-return map analysis](figures/rossler_return_map_alpha_0.86.png) | ![Periodic orbits](figures/rossler_orbits_alpha_0.86.png) |
--->
 
-<!--
 | Sensitivity to initial conditions | Attractor coloured by time |
 |---|---|
 | ![Divergence of two close trajectories](figures/rossler_chaos_alpha_0.86.png) | ![Attractor coloured by time](figures/rossler_attractor_coloured_alpha_0.86.png) |
--->
 
 ## Repository layout
 
@@ -76,7 +70,7 @@ requirements.txt
 ## Documentation
 
 The full presentation (theory, method, interpretation) is in French:
-`docs/rossler_presentation_fr.pdf`.
+[`docs/rossler_presentation_fr.pdf`](docs/rossler_presentation_fr.pdf).
 
 ## References
 
@@ -90,4 +84,4 @@ Komlan Gagnon and Michelle Meyou.
 
 ## License
 
-MIT, see LICENSE.
+MIT, see [LICENSE](LICENSE).
