@@ -33,8 +33,8 @@ The orbits are detected with tolerances on a short series, so they should be rea
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-username>/rossler-attractor-analysis.git
-cd rossler-attractor-analysis
+git clone https://github.com/GAG-EZE/Rossler-Attractor.git
+cd Rossler-Attractor
 pip install -r requirements.txt
 python rossler_analysis.py
 ```
